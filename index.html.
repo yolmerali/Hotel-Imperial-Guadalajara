@@ -2,188 +2,346 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hotel Imperial Guadalajara</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <style>
-    body { font-family: Arial, sans-serif; }
-    .hero {
-      background: linear-gradient(#0008,#0008),
-      url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600') center/cover;
-      color: white;
-      padding: 110px 20px;
-      text-align: center;
-    }
-    .room img { height: 220px; object-fit: cover; }
-    section { padding: 65px 0; }
-    footer { background: #17212b; color: white; padding: 25px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Imperial Guadalajara | Hospedaje y confort</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #c6a15b;
+  --dark: #17212b;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+.navbar {
+  background: var(--dark);
+}
+.navbar-brand {
+  color: var(--gold) !important;
+  font-weight: bold;
+}
+.hero {
+  min-height: 570px;
+  background: linear-gradient(#0008,#0008),
+  url("https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1800") center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.hero h1 {
+  font-size: clamp(2.5rem,6vw,4.5rem);
+  font-weight: bold;
+}
+.btn-gold {
+  background: var(--gold);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+}
+.btn-gold:hover {
+  background: #a9823e;
+  color: white;
+}
+section {
+  padding: 75px 0;
+}
+.section-title {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.room {
+  border: none;
+  overflow: hidden;
+  border-radius: 12px;
+  height: 100%;
+}
+.room img {
+  height: 240px;
+  object-fit: cover;
+}
+.room .price {
+  color: #a9823e;
+  font-size: 22px;
+  font-weight: bold;
+}
+.service {
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  height: 100%;
+  box-shadow: 0 3px 15px #0001;
+}
+.service-icon {
+  font-size: 35px;
+}
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 35px 0;
+}
+</style>
 </head>
+
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#">Hotel Imperial Guadalajara</a>
-    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
-        <li class="nav-item"><a class="nav-link" href="#habitaciones">Habitaciones</a></li>
-        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
-        <li class="nav-item"><a class="nav-link" href="#reservas">Reservaciones</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
-      </ul>
-    </div>
-  </div>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#inicio">HOTEL IMPERIAL</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+<li class="nav-item"><a class="nav-link" href="#habitaciones">Habitaciones</a></li>
+<li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+<li class="nav-item"><a class="nav-link" href="#reservas">Reservaciones</a></li>
+<li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+</ul>
+</div>
+</div>
 </nav>
 
 <header class="hero" id="inicio">
-  <div class="container">
-    <h1 class="display-3 fw-bold">Hotel Imperial Guadalajara</h1>
-    <p class="fs-4">Tu mejor experiencia de hospedaje en Guadalajara</p>
-    <a href="#reservas" class="btn btn-warning btn-lg mt-3">Reservar ahora</a>
-  </div>
+<div class="container">
+<p class="text-uppercase">Bienvenido a Guadalajara</p>
+<h1>Hotel Imperial Guadalajara</h1>
+<p class="fs-4">Elegancia, comodidad y hospitalidad en un solo lugar.</p>
+<a href="#habitaciones" class="btn btn-gold mt-3">Descubrir habitaciones</a>
+</div>
 </header>
 
 <section id="habitaciones">
-  <div class="container">
-    <h2 class="text-center mb-4">Nuestras habitaciones</h2>
-    <p class="text-center mb-5">Encuentra el espacio ideal para tu estancia.</p>
-    <div class="row g-4">
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="section-title">Nuestras habitaciones</h2>
+<p>Espacios diseñados para brindarte descanso y comodidad.</p>
+</div>
 
-      <div class="col-md-4">
-        <div class="card room h-100 shadow">
-          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" class="card-img-top" alt="Habitación estándar">
-          <div class="card-body">
-            <h4>Habitación estándar</h4>
-            <p>Comodidad y descanso para tus viajes.</p>
-            <h5>$1,200 MXN / noche</h5>
-          </div>
-        </div>
-      </div>
+<div class="row g-4">
 
-      <div class="col-md-4">
-        <div class="card room h-100 shadow">
-          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800" class="card-img-top" alt="Habitación ejecutiva">
-          <div class="card-body">
-            <h4>Habitación ejecutiva</h4>
-            <p>Mayor espacio y comodidad para tu estancia.</p>
-            <h5>$1,800 MXN / noche</h5>
-          </div>
-        </div>
-      </div>
+<div class="col-md-4">
+<div class="card room shadow-sm">
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Habitación estándar">
+<div class="card-body p-4">
+<h4>Habitación estándar</h4>
+<p>Ideal para viajeros que buscan comodidad y descanso.</p>
+<p class="price">$1,200 MXN</p>
+<p>Por noche</p>
+<a href="#reservas" class="btn btn-outline-dark">Reservar</a>
+</div>
+</div>
+</div>
 
-      <div class="col-md-4">
-        <div class="card room h-100 shadow">
-          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800" class="card-img-top" alt="Suite presidencial">
-          <div class="card-body">
-            <h4>Suite presidencial</h4>
-            <p>Una experiencia exclusiva de lujo y confort.</p>
-            <h5>$2,500 MXN / noche</h5>
-          </div>
-        </div>
-      </div>
+<div class="col-md-4">
+<div class="card room shadow-sm">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900" alt="Habitación ejecutiva">
+<div class="card-body p-4">
+<h4>Habitación ejecutiva</h4>
+<p>Mayor espacio y confort para viajes de negocios.</p>
+<p class="price">$1,800 MXN</p>
+<p>Por noche</p>
+<a href="#reservas" class="btn btn-outline-dark">Reservar</a>
+</div>
+</div>
+</div>
 
-    </div>
-  </div>
+<div class="col-md-4">
+<div class="card room shadow-sm">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900" alt="Suite presidencial">
+<div class="card-body p-4">
+<h4>Suite presidencial</h4>
+<p>Una experiencia especial con lujo y exclusividad.</p>
+<p class="price">$2,500 MXN</p>
+<p>Por noche</p>
+<a href="#reservas" class="btn btn-outline-dark">Reservar</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
 <section id="servicios" class="bg-light">
-  <div class="container text-center">
-    <h2 class="mb-5">Nuestros servicios</h2>
-    <div class="row g-4">
-      <div class="col-md-3"><h5>📶 WiFi gratuito</h5><p>Internet en todas las instalaciones.</p></div>
-      <div class="col-md-3"><h5>🍽️ Restaurante</h5><p>Opciones gastronómicas para nuestros huéspedes.</p></div>
-      <div class="col-md-3"><h5>🏊 Piscina</h5><p>Espacio para relajarte y disfrutar.</p></div>
-      <div class="col-md-3"><h5>🚗 Estacionamiento</h5><p>Estacionamiento para visitantes.</p></div>
-    </div>
-  </div>
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="section-title">Nuestros servicios</h2>
+<p>Todo lo que necesitas para disfrutar tu estancia.</p>
+</div>
+
+<div class="row g-4 text-center">
+<div class="col-md-3">
+<div class="service">
+<div class="service-icon">📶</div>
+<h5>WiFi gratuito</h5>
+<p>Conexión a internet en todas las instalaciones.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="service">
+<div class="service-icon">🍽️</div>
+<h5>Restaurante</h5>
+<p>Disfruta de una experiencia gastronómica.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="service">
+<div class="service-icon">🏊</div>
+<h5>Piscina</h5>
+<p>Relájate y disfruta de nuestros espacios.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="service">
+<div class="service-icon">🚗</div>
+<h5>Estacionamiento</h5>
+<p>Comodidad para quienes viajan en automóvil.</p>
+</div>
+</div>
+</div>
+</div>
 </section>
 
 <section id="reservas">
-  <div class="container">
-    <h2 class="text-center mb-4">Solicita tu reservación</h2>
-    <div class="row justify-content-center">
-      <div class="col-lg-7">
-        <form id="reserva" class="card p-4 shadow">
-          <label class="form-label">Nombre completo</label>
-          <input type="text" class="form-control mb-3" required>
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="section-title">Reserva tu habitación</h2>
+<p>Completa tus datos para solicitar una reservación.</p>
+</div>
 
-          <label class="form-label">Correo electrónico</label>
-          <input type="email" class="form-control mb-3" required>
+<div class="row justify-content-center">
+<div class="col-lg-7">
+<form id="reserva" class="card p-4 shadow border-0">
 
-          <label class="form-label">Fecha de entrada</label>
-          <input type="date" class="form-control mb-3" required>
+<label class="form-label">Nombre completo</label>
+<input type="text" id="nombre" class="form-control mb-3" required>
 
-          <label class="form-label">Fecha de salida</label>
-          <input type="date" class="form-control mb-3" required>
+<label class="form-label">Correo electrónico</label>
+<input type="email" id="correo" class="form-control mb-3" required>
 
-          <label class="form-label">Tipo de habitación</label>
-          <select class="form-select mb-3" required>
-            <option value="">Selecciona una habitación</option>
-            <option>Estándar - $1,200 MXN</option>
-            <option>Ejecutiva - $1,800 MXN</option>
-            <option>Suite presidencial - $2,500 MXN</option>
-          </select>
+<label class="form-label">Fecha de entrada</label>
+<input type="date" id="entrada" class="form-control mb-3" required>
 
-          <label class="form-label">Número de huéspedes</label>
-          <input type="number" class="form-control mb-3" min="1" max="10" value="1" required>
+<label class="form-label">Fecha de salida</label>
+<input type="date" id="salida" class="form-control mb-3" required>
 
-          <button type="submit" class="btn btn-dark btn-lg">Enviar solicitud</button>
-          <p id="mensaje" class="text-success mt-3"></p>
-        </form>
-      </div>
-    </div>
-  </div>
+<label class="form-label">Habitación</label>
+<select id="habitacion" class="form-select mb-3" required>
+<option value="">Selecciona una habitación</option>
+<option value="Estándar - $1,200">Estándar - $1,200 MXN</option>
+<option value="Ejecutiva - $1,800">Ejecutiva - $1,800 MXN</option>
+<option value="Suite presidencial - $2,500">Suite presidencial - $2,500 MXN</option>
+</select>
+
+<label class="form-label">Número de huéspedes</label>
+<input type="number" id="huespedes" min="1" max="10" value="1" class="form-control mb-4" required>
+
+<button type="submit" class="btn btn-gold btn-lg">Solicitar reservación</button>
+<p id="mensaje" class="mt-3 text-success"></p>
+
+</form>
+</div>
+</div>
+</div>
 </section>
 
 <section class="bg-light">
-  <div class="container">
-    <h2 class="text-center mb-4">Descubre Guadalajara</h2>
-    <div class="row g-4 text-center">
-      <div class="col-md-4">
-        <h5>Catedral de Guadalajara</h5>
-        <p>Uno de los monumentos más emblemáticos de la ciudad.</p>
-      </div>
-      <div class="col-md-4">
-        <h5>Centro Histórico</h5>
-        <p>Historia, arquitectura y cultura mexicana.</p>
-      </div>
-      <div class="col-md-4">
-        <h5>Tlaquepaque</h5>
-        <p>Artesanías, gastronomía y tradición jalisciense.</p>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="section-title">Descubre Guadalajara</h2>
+<p>Explora algunos de los lugares más emblemáticos de Jalisco.</p>
+</div>
+
+<div class="row text-center g-4">
+<div class="col-md-4">
+<h4>Catedral de Guadalajara</h4>
+<p>Arquitectura e historia en el corazón de la ciudad.</p>
+</div>
+<div class="col-md-4">
+<h4>Centro Histórico</h4>
+<p>Cultura, gastronomía y tradición mexicana.</p>
+</div>
+<div class="col-md-4">
+<h4>Tlaquepaque</h4>
+<p>Artesanías, música y ambiente tradicional.</p>
+</div>
+</div>
+</div>
 </section>
 
 <section id="contacto">
-  <div class="container text-center">
-    <h2>Contáctanos</h2>
-    <p>Hotel Imperial Guadalajara</p>
-    <p>Guadalajara, Jalisco, México</p>
-    <p>Correo: contacto@hotelimperial.com</p>
-    <p>Teléfono: (33) 0000 0000</p>
-  </div>
+<div class="container text-center">
+<h2 class="section-title">Contáctanos</h2>
+<p>Hotel Imperial Guadalajara</p>
+<p>Guadalajara, Jalisco, México</p>
+<p>Correo: contacto@hotelimperial.com</p>
+<p>Teléfono: (33) 0000 0000</p>
+</div>
 </section>
 
 <footer class="text-center">
-  <p class="mb-1">© 2026 Hotel Imperial Guadalajara</p>
-  <small>Proyecto académico de desarrollo web. Información y reservaciones de demostración.</small>
+<div class="container">
+<h4>Hotel Imperial Guadalajara</h4>
+<p>Elegancia y hospitalidad.</p>
+<small>© 2026 Hotel Imperial Guadalajara. Proyecto demostrativo.</small>
+</div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
-  document.getElementById("reserva").addEventListener("submit", function(e) {
-    e.preventDefault();
-    document.getElementById("mensaje").textContent =
-      "¡Solicitud de reservación recibida! Esta es una demostración.";
-    this.reset();
-  });
+const entrada = document.getElementById("entrada");
+const salida = document.getElementById("salida");
+
+const hoy = new Date();
+const fechaHoy = new Date(hoy.getTime() - hoy.getTimezoneOffset() * 60000)
+.toISOString().split("T")[0];
+
+entrada.min = fechaHoy;
+salida.min = fechaHoy;
+
+entrada.addEventListener("change", function() {
+salida.min = this.value;
+if (salida.value && salida.value <= this.value) {
+salida.value = "";
+}
+});
+
+document.getElementById("reserva").addEventListener("submit", function(e) {
+e.preventDefault();
+
+if (salida.value <= entrada.value) {
+document.getElementById("mensaje").textContent =
+"La fecha de salida debe ser posterior a la entrada.";
+document.getElementById("mensaje").className = "mt-3 text-danger";
+return;
+}
+
+const datos = {
+nombre: document.getElementById("nombre").value,
+correo: document.getElementById("correo").value,
+entrada: entrada.value,
+salida: salida.value,
+habitacion: document.getElementById("habitacion").value,
+huespedes: document.getElementById("huespedes").value
+};
+
+document.getElementById("mensaje").textContent =
+"¡Gracias " + datos.nombre + "! Tu solicitud fue registrada en esta demostración.";
+
+this.reset();
+salida.min = fechaHoy;
+});
 </script>
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
